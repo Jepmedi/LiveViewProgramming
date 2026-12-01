@@ -231,5 +231,4 @@ interface Clerk {
 /open views/TicTacToe/TicTacToe.java
 /open views/Dot/Dot.java
 /open views/Input/Slider.java
-
 // LiveView view = Clerk.view();

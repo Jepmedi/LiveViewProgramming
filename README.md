@@ -1,3 +1,13 @@
+> **Fork von [denkspuren/LiveViewProgramming](https://github.com/denkspuren/LiveViewProgramming)** (Prof. Dominikus Herzberg, THM).
+> Auf dem Branch `jepmedi` liegen meine eigenen Erweiterungen aus der Lehrveranstaltung:
+>
+> - **Vier gewinnt (Connect 4)** – Spiellogik in Java (`Connect4.java`, `ConnectView.java`), Darstellung im Browser mit JavaScript (`views/4Gewinn/Connect4.js`), dokumentiert als Literate Program mit `Clerk.markdown` (`views/TicTacToe/TicTacToe.java`, `Connect4.pdf`)
+> - **Nim** mit optimaler Strategie über XOR (`logo.java`)
+> - **Schere-Stein-Papier** (`views/Shiffumi/Shiffumi.java`)
+> - **Game of Life** (`web/Gol.java`)
+>
+> — Landry Jepmedi
+
 # Live View Programming mit Java und der JShell
 
 Das _Live View Programming_ (LVP) bietet Ihnen für die Programmierung mit Java _Views_ an, die im Web-Browser dargestellt werden. Mit dem Browser steht Ihnen ein mächtiges Ausgabegerät für Text, Bilder, Grafiken, Videos, interaktive Animationen etc. zur Verfügung. Auf genau diese Browser-Fähigkeiten greift das _Live View Programming_ zurück.

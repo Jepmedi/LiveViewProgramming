@@ -5,7 +5,10 @@ body {
     margin: auto;
     padding: 20px;
     color: #333;
-    background-color: #f8f8f8;
+    background-color:#9D7153;
+    display: flex;
+    justify-content: center;
+    align-content: center;
 }
 
 h1, h2, h3, h4, h5, h6 {
